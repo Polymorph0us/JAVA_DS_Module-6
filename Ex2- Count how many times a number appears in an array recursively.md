@@ -15,8 +15,8 @@ To write a Java program to Count how many times a number appears in an array rec
 ```java
 /*
 Program Count how many times a number appears in an array recursively.
-Developed by:Rithika k
-RegisterNumber: 212224230230
+Developed by: Keerthan D
+RegisterNumber: 212224240075
 */
 import java.util.Scanner;
 

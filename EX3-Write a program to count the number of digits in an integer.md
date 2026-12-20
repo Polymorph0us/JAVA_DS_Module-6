@@ -15,8 +15,8 @@
 ```java
 /*
 Program to to count the number of digits in an integer
-Developed by: rithika K
-RegisterNumber: 212224230230
+Developed by: Keerthan D
+RegisterNumber: 212224240075
 */
 
 import java.util.Scanner;
